@@ -1,5 +1,25 @@
 # Change Log
 
+## [2.6.0]
+
+### Added
+
+- **Move a license to another computer** — **Release license from this computer** on the License page gives the seat back. On the other computer choose **I already have a license**, enter the e-mail address, company and country of the purchase, then the code sent to that e-mail address. If the old computer is broken or out of reach, the new one can take its seat over; the old computer loses the license when it next starts the extension. A seat can change computers 3 times in 30 days. Free trials cannot be moved.
+- **License check at every start** — the extension confirms the license with the CMsoft license server at every start and every two hours while it runs. Without a connection PRO keeps working for 30 days after the last confirmation, and a reminder appears in the last week. Licenses CMsoft issues for computers without internet can work offline without this limit.
+- **One license for several computers** — the purchase page asks for the number of computers; you get one license with that many seats (one license ID, one e-mail address, one invoice). Each other computer activates it with **I already have a license**.
+- **Change seats** — **Change seats…** on the License page adds computers to a subscription, or removes free ones. **Show price** shows what is charged now for the rest of the period and what each renewal costs; the change is confirmed before Paddle charges it.
+- **Blocked license** — if more computers use one license at the same time than it has seats, the license server blocks it. PRO features stop, and the extension shows the license number with a **Contact CMsoft** button. Once CMsoft has unblocked the license, **Refresh license status** brings PRO back.
+
+### Changed
+
+- **License validity** — the License page and the CMsoft status bar item show the end of the license, and the page shows the date of the next online check separately.
+- **License documents** — EULA 1.5, Terms of Sale 1.5 and Privacy Policy 1.6 describe moving licenses, the online check and the automatic block.
+- **License page buttons** — **Refresh license status**, **Release license from this computer**, **Change seats…** and the other buttons of the License page have an outline and a hover colour, so they look like buttons in every colour theme.
+
+### Fixed
+
+- **License page after Activate License Key** — after you enter the key of another license, the License page shows that license's plan, renewal and seats right away, not the previous license's until **Refresh license status**.
+
 ## [2.5.0]
 
 - **CFC charts in the graphical preview** — CFC chart files (`*.cfc.xml`, TIA Portal V21, as CMsoft Import for TiaPortal exports them into the `Charts` folder of the PLC) open like a block: the partitions **A, B, C …** as tabs, the sheets of each partition (1 … 6) one below the other, the blocks and nested charts with their pins, values and comments, the text boxes, and the connections drawn like in the TIA Portal CFC editor — at right angles, in staircases that do not cross where they need not, with the sheet bars at the edges and colors by data type. A click on a sheet bar entry goes to the other end of the connection — another partition or another chart file — and selects the pin there, as TIA Portal does; a click on a line highlights the whole connection. Right-click a block for **Open block** (its FB or FC) and **Go to Source Line** (its line in the chart file); instructions and nested charts offer **Go to Source Line** too.

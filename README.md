@@ -3,7 +3,7 @@
 🌐 **[www.cmsoft.com.pl](https://www.cmsoft.com.pl)** — all CMsoft extensions, the shop and contact
 
 <!-- VERSION-BADGE -->
-[![Version](https://img.shields.io/badge/version-2.5.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.6.0-blue)](CHANGELOG.md)
 <!-- /VERSION-BADGE -->
 
 [![VS Code](https://img.shields.io/badge/VS%20Code-%3E%3D1.95.0-blue?logo=visualstudiocode)](https://code.visualstudio.com/)
@@ -107,7 +107,7 @@ CMsoft Viewer for TiaPortal is free to use; a **CMsoft Viewer for TiaPortal PRO*
 
 When the FREE minute of a PLC connection is used up, the preview goes offline — press **Go online** again to continue.
 
-**Activating PRO:** run **CMsoft Viewer for TiaPortal: Manage License / Subscription** (or click **CMsoft** in the status bar — one item lists the licenses and the manuals of all installed CMsoft extensions). The license panel offers a **free 14-day trial**, **Buy online** (one month or one year per license - a license covers one computer - as a subscription that renews automatically — current prices on the [purchase page](https://extensions.cmsoft.com.pl/pricing?product=tia-viewer)), ordering by e-mail, or activating a license key you already have. An order names the buyer's company and country. **Refresh license status** fetches this computer's license from the license server — e.g. after a purchase whose panel was closed before the payment was confirmed. With an active license the panel shows **Your license**, with **Extend license** for a license that does not renew on its own and **Cancel subscription** for a renewing subscription (it ends with the paid period). The license is bound to the computer (a hashed hardware ID); deactivating it only removes it from this computer - to move it to another computer, contact the vendor. See [TERMS.md](TERMS.md) and [PRIVACY.md](PRIVACY.md).
+**Activating PRO:** run **CMsoft Viewer for TiaPortal: Manage License / Subscription** (or click **CMsoft** in the status bar — one item lists the licenses and the manuals of all installed CMsoft extensions). The license panel offers a **free 14-day trial**, **Buy online** (one month or one year per seat - each seat covers one computer, one license can have several - as a subscription that renews automatically — current prices on the [purchase page](https://extensions.cmsoft.com.pl/pricing?product=tia-viewer)), ordering by e-mail, or activating a license key you already have. An order names the buyer's company and country. **Refresh license status** fetches this computer's license from the license server — e.g. after a purchase whose panel was closed before the payment was confirmed. With an active license the panel shows **Your license**, with **Extend license** for a license that does not renew on its own and, for a renewing subscription, **Cancel subscription** (it ends with the paid period) and **Change seats…** (add or remove computers). The license is bound to the computer (a hashed hardware ID) and confirmed with the license server at every start; PRO keeps working for 30 days without a connection. **Release license from this computer** gives the seat back, and **I already have a license** activates the license on another computer (with the e-mail address, company and country of the purchase and a code sent by e-mail). See [TERMS.md](TERMS.md) and [PRIVACY.md](PRIVACY.md).
 
 ---
 
