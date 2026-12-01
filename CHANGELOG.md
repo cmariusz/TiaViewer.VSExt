@@ -1,5 +1,11 @@
 # Change Log
 
+## [2.7.0]
+
+### Added
+
+- Support for **TIA Portal V21.1** files.
+
 ## [2.6.0]
 
 ### Added
