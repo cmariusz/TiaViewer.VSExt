@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.8.0]
+
+### Fixed
+
+- **License check-in** — closing or reloading a VS Code window was not reported to the license server, and with several windows open only one of them checked in every two hours. Now every window checks in at its start and every two hours, and reports when it closes, as the privacy policy describes.
+- **PLC Online without the right "Query diagnostics"** — **Go online** failed with *Error: Permission denied* when the web server user may read variables but not query diagnostics, in VS Code and in the web preview. Now PLC Online goes online and shows **CPU: unknown (no right "Query diagnostics")**, and **Test connection** names the rights the user lacks.
+
 ## [2.7.0]
 
 ### Added
