@@ -3,7 +3,7 @@
 🌐 **[www.cmsoft.com.pl](https://www.cmsoft.com.pl)** — all CMsoft extensions, the shop and contact
 
 <!-- VERSION-BADGE -->
-[![Version](https://img.shields.io/badge/version-2.8.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.9.0-blue)](CHANGELOG.md)
 <!-- /VERSION-BADGE -->
 
 [![VS Code](https://img.shields.io/badge/VS%20Code-%3E%3D1.95.0-blue?logo=visualstudiocode)](https://code.visualstudio.com/)
@@ -91,6 +91,21 @@ The extension ships TextMate grammars (the same mechanism the C/C++ and C# exten
 
 ---
 
+### WinCC Unified screen editor
+
+| Capability                     | Description |
+| ------------------------------ | ----------- |
+| **Screen editor**              | A click on a screen file of TIA Portal V21.1 (`<screen>.screen.hmi.yml`, exported by CMsoft Import for TiaPortal) shows the screen as TIA Portal draws it and edits it like the screen editor of TIA Portal: toolbox (basic objects, elements, controls), selection with the mouse and a frame, moving with snap to the grid and the arrow keys, resize handles, inspector with properties (set ones bold, defaults of TIA Portal grey), events (a new event opens its JavaScript function), tag and script dynamizations, layers and a list of objects; align, distribute, same size, z-order, groups, copy / cut / paste (also into another screen), duplicate, text editing in place, zoom and grid. Every change is written into the screen file and the files beside it the way TIA Portal writes them — undo, redo and save are VS Code's, and **Import File** of CMsoft Import for TiaPortal brings the screen back into TIA Portal. The JSON screen files of TIA Portal V17 - V21 (`Screens/<screen>.json` of CMsoft Import for TiaPortal) are edited the same way (**Open WinCC Unified Screen Editor**, or **Open With…**) and go back with its **Export HMI to TIA Portal**; their scripts are in the screen file, and they have no groups and no layers (TIA Portal Openness V17 - V21 does not show them). |
+
+### LAD / FBD / GRAPH editor
+
+| Capability                     | Description |
+| ------------------------------ | ----------- |
+| **LAD / FBD editor**           | **Edit Block (LAD / FBD / GRAPH Editor)** (right-click a block, the editor title of its preview or text) opens an LAD / FBD block of TIA Portal V20 - V21.1 in the SIMATIC SD format (`<block>.s7dcl` + `.s7res`, the export of CMsoft Import for TiaPortal) drawn like the graphical preview, and edits it like the program editor of TIA Portal: a toolbox with contacts, coils, set / reset, edges, AND / OR / XOR, assignments, flip-flops, comparators, MOVE, math, timers and counters (a new timer gets its multi-instance in the function block); click inserts at the selection, drag drops onto an element (in front, after, with Shift parallel) or an input of a box; parallel and output branches (LAD), logic in front of an input, more inputs and negated pins (FBD); the operand of a new element is typed at once (the members of the block and the PLC tags and data blocks of the PLC are suggested; a name without `#` or quotes is taken as in TIA Portal), a double-click edits any operand; an inspector with the type, the operands, the pins and the data type; networks are added (LAD or FBD), copied, moved and deleted, their title and comment edited in place. |
+| **GRAPH editor**               | A GRAPH block (`.xml`) opens as its sequence: a step + transition after the selected one, alternative branches (with a jump), simultaneous branches, jumps and the end of the sequence, deleting; name, number, initial step and times of a step, its actions (event, qualifier, interlock, action); beside the sequence the transition condition, the interlock and the supervision of the selected step - edited like an FBD / LAD network. |
+
+Every change is written into the block source the way TIA Portal writes it (unchanged lines stay as they are) — undo, redo and save are VS Code's, and **Import File** of CMsoft Import for TiaPortal brings the block back into TIA Portal. Tested with TIA Portal V21 and V21.1: blocks changed in the editor import, compile and export again unchanged. Viewing is free, editing needs PRO.
+
 ## FREE and PRO
 
 CMsoft Viewer for TiaPortal is free to use; a **CMsoft Viewer for TiaPortal PRO** license unlocks the generated previews, unlimited online monitoring and the AI tools:
@@ -98,6 +113,10 @@ CMsoft Viewer for TiaPortal is free to use; a **CMsoft Viewer for TiaPortal PRO*
 | Feature                                                                                   | FREE                   | PRO                |
 | ----------------------------------------------------------------------------------------- | ---------------------- | ------------------ |
 | Graphical LAD/FBD/SCL/GRAPH/CFC preview in VS Code, SVGHMI widget preview, syntax highlighting, Review last changes | ✅                     | ✅                 |
+| WinCC Unified screens in the screen editor: view                                          | ✅                     | ✅                 |
+| WinCC Unified screen editor: edit screens (TIA Portal V21.1 screen files)                 | ⛔                     | ✅                 |
+| LAD / FBD / GRAPH editor: view                                                            | ✅                     | ✅                 |
+| LAD / FBD / GRAPH editor: edit blocks (SD sources of TIA Portal V20 - V21.1, GRAPH)       | ⛔                     | ✅                 |
 | PLC Online in the VS Code preview (live values, write to PLC)                             | 1 minute per connection | ✅ unlimited      |
 | Online trend chart in VS Code                                                             | 1 variable             | ✅ up to 10        |
 | Generate HTML preview file                                                                | ⛔                     | ✅                 |
@@ -107,7 +126,7 @@ CMsoft Viewer for TiaPortal is free to use; a **CMsoft Viewer for TiaPortal PRO*
 
 When the FREE minute of a PLC connection is used up, the preview goes offline — press **Go online** again to continue.
 
-**Activating PRO:** run **CMsoft Viewer for TiaPortal: Manage License / Subscription** (or click **CMsoft** in the status bar — one item lists the licenses and the manuals of all installed CMsoft extensions). The license panel offers a **free 14-day trial**, **Buy online** (one month or one year per seat - each seat covers one computer, one license can have several - as a subscription that renews automatically — current prices on the [purchase page](https://extensions.cmsoft.com.pl/pricing?product=tia-viewer)), ordering by e-mail, or activating a license key you already have. An order names the buyer's company and country. **Refresh license status** fetches this computer's license from the license server — e.g. after a purchase whose panel was closed before the payment was confirmed. With an active license the panel shows **Your license**, with **Extend license** for a license that does not renew on its own and, for a renewing subscription, **Cancel subscription** (it ends with the paid period) and **Change seats…** (add or remove computers). The license is bound to the computer (a hashed hardware ID) and confirmed with the license server at every start; PRO keeps working for 30 days without a connection. **Release license from this computer** gives the seat back, and **I already have a license** activates the license on another computer (with the e-mail address, company and country of the purchase and a code sent by e-mail). See [TERMS.md](TERMS.md) and [PRIVACY.md](PRIVACY.md).
+**Activating PRO:** run **CMsoft Viewer for TiaPortal: Manage License / Subscription** (or click **CMsoft** in the status bar — one item lists the licenses and the manuals of all installed CMsoft extensions). The license panel offers a **free 14-day trial**, **Buy online** (one month or one year per seat - each seat covers one computer, one license can have several - as a subscription that renews automatically — current prices on the [purchase page](https://extensions.cmsoft.com.pl/pricing?product=tia-viewer)), ordering by e-mail, or activating a license key you already have. An order names the buyer's company and country. **Refresh license status** fetches this computer's license from the license server — e.g. after a purchase whose panel was closed before the payment was confirmed. With an active license the panel shows **Your license**, with **Extend license** for a license that does not renew on its own and, for a renewing subscription, **Cancel subscription** (it ends with the paid period) and **Change seats…** (add or remove computers). The license is bound to the computer (a hashed hardware ID) and confirmed with the license server at every start; PRO keeps working for 30 days without a connection. A PRO license of **CMsoft Import for TiaPortal** activated on the same computer unlocks the PRO features here too, without a license of its own — the panel then shows *PRO through your CMsoft Import for TiaPortal license*. **Release license from this computer** gives the seat back, and **I already have a license** activates the license on another computer (with the e-mail address, company and country of the purchase and a code sent by e-mail). See [TERMS.md](TERMS.md) and [PRIVACY.md](PRIVACY.md).
 
 ---
 
@@ -216,7 +235,7 @@ The extension also runs a localhost-only **MCP server** (Streamable HTTP, `http:
 { "version": 1, "host": "127.0.0.1", "port": 58470, "token": "…", "endpoint": "/mcp", "transport": "streamable-http" }
 ```
 
-The file is always written to the extension's global storage, and to the workspace as well once the workspace is used for TIA work (unless `tiaViewer.mcp.writeWorkspaceStateFile` is disabled); the workspace copy is listed in `.tia/.gitignore`, so the token does not end up in the project's repository. The port and the per-start Bearer `token` change on every activation, so clients must read the file each session; `GET /health` (no auth) returns the tool list. The server answers only requests addressed to the loopback interface — a `Host` or browser `Origin` naming another host is refused (DNS rebinding protection). PLC writes requested by an MCP client are confirmed by **you** with a modal VS Code dialog unless `tiaViewer.lmTools.autoConfirmPlcWrites` is enabled. Command Palette: **CMsoft Viewer for TiaPortal: Start MCP Server** re-enables the server when it was disabled.
+The file is always written to the extension's global storage, and to the workspace as well once the workspace is used for TIA work (unless `tiaViewer.mcp.writeWorkspaceStateFile` is disabled); the `.tia` folder gets a `.gitignore` of its own that keeps everything in it out of Git, so the token does not end up in the project's repository. The port and the per-start Bearer `token` change on every activation, so clients must read the file each session; `GET /health` (no auth) returns the tool list. The server answers only requests addressed to the loopback interface — a `Host` or browser `Origin` naming another host is refused (DNS rebinding protection). PLC writes requested by an MCP client are confirmed by **you** with a modal VS Code dialog unless `tiaViewer.lmTools.autoConfirmPlcWrites` is enabled. Command Palette: **CMsoft Viewer for TiaPortal: Start MCP Server** re-enables the server when it was disabled.
 
 ### Generating WinCC SVGHMI widgets from GRAPH sequences (PRO, experimental)
 
@@ -310,6 +329,8 @@ Sibling folders are located by walking up to 6 parent directories from the viewe
 | `Generate Web Preview`       | Explorer right-click on a PLC folder, Command Palette (the PLC of the active file) | Render the whole PLC to a browsable HTML site (PRO) |
 | `Generate WinCC SVGHMI (GRAPH)` | Explorer right-click on GRAPH block export(s) / a folder, editor title of a GRAPH preview | Write the GRAPH sequences as dynamic SVG widgets (`.svghmi`) for WinCC Unified / WinCC V8 (PRO, experimental) |
 | `Open SVGHMI Preview`        | Explorer right-click on a `.svghmi` file, editor title of its text editor   | Open the widget preview (to the side when invoked from the text editor) |
+| `Open WinCC Unified Screen Editor` | Explorer right-click on a screen file (`*.screen.hmi.yml`, a `.json` below `Screens`), editor title of its text editor; a click on a `*.screen.hmi.yml` opens it too | Show a WinCC Unified screen as TIA Portal draws it and edit it like the screen editor of TIA Portal (editing: PRO, TIA Portal V21.1 screen files) |
+| `Edit Block (LAD / FBD / GRAPH Editor)` | Explorer right-click on a block source (`.s7dcl`, a GRAPH `.xml`), editor title of its preview or text editor | Edit an LAD / FBD / GRAPH block like the program editor of TIA Portal (editing: PRO) |
 | `Open block`                 | Preview right-click on a call box                                            | Open the called FB/FC in the viewer             |
 | `Go to Source Line`          | Preview right-click on a network / part / GRAPH step or transition / interface variable | Jump to the source line in the editor           |
 | `CMsoft Viewer for TiaPortal: Start MCP Server` | Command Palette                                                                      | Enable the MCP server when it was disabled      |

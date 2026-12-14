@@ -2,7 +2,7 @@
 
 **Product:** CMsoft Viewer for TiaPortal (formerly TIA Viewer) — Visual Studio Code extension (`MariuszCzyrnek.tia-viewer`)
 **Controller:** Mariusz Czyrnek CM-SOFT, trading as CMsoft, Kornatka 23, 32-410 Dobczyce, Poland, VAT-ID: PL 894-253-07-59 — `office@cmsoft.com.pl`
-**Version:** 1.6 — 2026-11-27 (applies to extension version 2.0.0 and later)
+**Version:** 1.7 — 2026-12-14 (applies to extension version 2.0.0 and later)
 
 ---
 
@@ -30,6 +30,17 @@ address you provide, using the credentials you enter. PLC credentials are stored
 in Visual Studio Code SecretStorage (and, in browser-based web previews, kept in
 memory only) and are never sent anywhere except to that PLC. No online values,
 tag names or project data are transmitted to the Licensor.
+
+**A license of CMsoft Import for TiaPortal on the computer.** To check whether a
+license of CMsoft Import for TiaPortal activated on the computer also unlocks the
+Paid Features (EULA Section 2), the extension reads that license where CMsoft
+Import for TiaPortal keeps it (`%ProgramData%\TiaAI`, or `%LOCALAPPDATA%\TiaAI`,
+encrypted with Windows' data protection): its key, with the e-mail address,
+company, license ID and hardware identifier the key carries. The check runs on
+your computer only. The extension sends nothing about that license, does not
+change it, and shows its e-mail address and validity in its license panel.
+CMsoft Import for TiaPortal itself confirms its license with the license server
+as its own privacy policy describes.
 
 ## 2a. Data forwarded by AI Assistants you use
 

@@ -2,7 +2,7 @@
 
 **Product:** CMsoft Viewer for TiaPortal (formerly TIA Viewer) — Visual Studio Code extension (`MariuszCzyrnek.tia-viewer`)
 **Seller:** Mariusz Czyrnek CM-SOFT, trading as CMsoft, Kornatka 23, 32-410 Dobczyce, Poland, VAT-ID: PL 894-253-07-59 — `office@cmsoft.com.pl`, [https://shop.cmsoft.com.pl](https://shop.cmsoft.com.pl)
-**Version:** 1.5 — 2026-11-27
+**Version:** 1.6 — 2026-12-14
 
 These Terms of Sale govern the purchase of paid plans for the Software. Use of
 the Software itself is governed by the [End User License Agreement](LICENSE.md)
@@ -19,6 +19,13 @@ any payment and without activation. Paid Features require an active license: a
 subscription or a free trial. The current split between Free and Paid Features,
 and the current prices, are published on the product purchase page and in the
 [`README.md`](README.md) of the applicable version.
+
+A license of CMsoft Import for TiaPortal (`MariuszCzyrnek.tia-import`) — a
+subscription, another paid license or its free trial — activated on a computer
+also includes the Paid Features of the Software on that computer, for as long as
+it is valid (EULA Section 2); no separate purchase is needed for that computer.
+Such a license is bought, renewed, moved and cancelled under the terms of sale of
+CMsoft Import for TiaPortal, not under these Terms.
 
 ## 2. No purchase through the extension registries
 

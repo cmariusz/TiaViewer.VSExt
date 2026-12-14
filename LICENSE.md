@@ -3,7 +3,7 @@
 **Product:** CMsoft Viewer for TiaPortal (formerly TIA Viewer) — Visual Studio Code extension (`MariuszCzyrnek.tia-viewer`)
 **Licensor:** Mariusz Czyrnek CM-SOFT, trading as CMsoft, Kornatka 23, 32-410 Dobczyce, Poland, VAT-ID: PL 894-253-07-59 — `office@cmsoft.com.pl`, [https://shop.cmsoft.com.pl](https://shop.cmsoft.com.pl) ("Licensor", "we", "us")
 **Applies to:** version **2.0.0** and later
-**Version of this EULA:** 1.5 — 2026-11-27
+**Version of this EULA:** 1.6 — 2026-12-14
 
 > **IMPORTANT — READ CAREFULLY.** This End User License Agreement ("Agreement")
 > is a legal agreement between you (an individual or a legal entity, "you") and
@@ -38,7 +38,8 @@
   paid subscription, as described in the product documentation for the
   applicable version.
 - **"Paid Features"** — functionality that requires a valid, unexpired
-  subscription or license key.
+  subscription or license key — of the Software, or of CMsoft Import for
+  TiaPortal as described in Section 2.
 - **"License Key"** — the activation data issued by the Licensor that unlocks
   Paid Features.
 - **"Authorized Registry"** — the Visual Studio Marketplace operated by
@@ -94,6 +95,17 @@ server blocks the license automatically and Paid Features stop on all its
 workstations until the Licensor has reviewed the case. You may contact the
 Licensor to have the block reviewed by a person; the Licensor answers within two
 business days and lifts the block when the use complied with this Agreement.
+
+**Licenses of CMsoft Import for TiaPortal.** A valid license of the Paid
+Features of CMsoft Import for TiaPortal (Visual Studio Code extension
+`MariuszCzyrnek.tia-import`) — a subscription, another paid license or its free
+trial while it runs — activated on a workstation also entitles its holder to use
+the Paid Features of the Software on that workstation, for as long as that
+license is valid. It gives no Seat of the Software of its own: the Seats, their
+moves, renewal and cancellation follow that license and the terms under which it
+was acquired. The Software checks such a license on the workstation itself; it
+does not confirm it with the license server — CMsoft Import for TiaPortal does.
+A license of the Software itself, when one is activated, takes precedence.
 
 ## 3. Restrictions
 
