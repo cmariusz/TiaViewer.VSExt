@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.10.0]
+
+### Added
+
+- **PLC Online over OPC UA** — the PLC Online panel of a preview connects through the OPC UA server of the CPU (now the default; a connection set up with 2.9.0 stays on the web API) or, as before, through the web API (**Connection**). With OPC UA you choose the **Port** and the **Security** (None, Basic256Sha256 Sign or Sign & Encrypt) and log in with a user of the CPU; the first connection asks you to trust the server certificate. The password never goes over the network readable: a CPU that would take it unencrypted gets no password, and the panel asks for **Sign & Encrypt**. Closing VS Code logs the previews out of their PLCs, so the CPU frees its OPC UA sessions at once. Values, writing, GRAPH, the trend chart and the PLC tools work the same way. When CMsoft Import for TiaPortal exported the PLC, the panel takes the address, the port and the strongest security of its OPC UA server from that export.
+- **Connection settings asked only once per PLC** — while a preview of a PLC is online, every other preview of the same PLC goes online by itself with the same settings, and a preview opened later fills the panel with the settings of the last connection to that PLC. A preview you take offline stays offline, an online preview stays online when its file changes, and previews of blocks outside a PLC folder share nothing.
+
 ## [2.9.0]
 
 ### Added

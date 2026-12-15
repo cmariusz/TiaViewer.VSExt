@@ -77,8 +77,11 @@ Visual Studio Marketplace and the Open VSX Registry.
 In scope:
 
 - the extension code and the bundled .NET viewer library (`TiaViewer.dll`);
-- the PLC online features (web-server session handling, HTTPS/certificate
-  guidance, the Accessible/Writable attribute checks before reads and writes);
+- the PLC online features (web-server and OPC UA session handling, the
+  OPC UA security - None / Basic256Sha256 Sign / Sign & Encrypt, the encrypted
+  user token, the client certificate kept DPAPI-protected per Windows user -,
+  HTTPS/certificate guidance and the trust of PLC certificates, the
+  Accessible/Writable attribute checks before reads and writes);
 - the language model tools (`tia_viewer_plc_sessions`, `tia_viewer_plc_read`,
   `tia_viewer_plc_write`, `tia_viewer_trend_data`), including the per-write
   confirmation and the `tiaViewer.lmTools.autoConfirmPlcWrites` safeguard;

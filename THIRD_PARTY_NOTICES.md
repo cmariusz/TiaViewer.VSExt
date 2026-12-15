@@ -47,7 +47,10 @@ it when dependencies change (see the checklist below).
   packages); only the `net48` build ships. It references only .NET Framework
   platform assemblies: `System.IO.Compression` (xlsx tag tables),
   `System.Net.Http` (PLC web API), `System.Management` and `System.Security`
-  (license hardware fingerprint and protected license store).
+  (license hardware fingerprint, protected license store, the protected OPC UA
+  client certificate). The OPC UA client of PLC Online is CMsoft's own
+  implementation of the OPC UA binary protocol (OPC 10000-6) on .NET Framework
+  sockets and cryptography - no OPC Foundation or other third-party code.
   No third-party .NET binaries are redistributed.
 
 ## Build-time tools (not redistributed)

@@ -3,7 +3,7 @@
 🌐 **[www.cmsoft.com.pl](https://www.cmsoft.com.pl)** — all CMsoft extensions, the shop and contact
 
 <!-- VERSION-BADGE -->
-[![Version](https://img.shields.io/badge/version-2.9.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.10.0-blue)](CHANGELOG.md)
 <!-- /VERSION-BADGE -->
 
 [![VS Code](https://img.shields.io/badge/VS%20Code-%3E%3D1.95.0-blue?logo=visualstudiocode)](https://code.visualstudio.com/)
@@ -191,7 +191,9 @@ Every block source under `Program blocks`, `PLC data types` and `Technology obje
 
 #### PLC Online (live values)
 
-The navigator sidebar contains a collapsible **PLC Online** panel that connects the preview directly to a SIMATIC S7 CPU (S7-1500 / S7-1200 G2) through its built-in web server (JSON-RPC API — see `.github/SimaticWebApi.md`):
+In the VS Code preview, the **PLC Online** panel connects either through the **OPC UA server** of the CPU (the default) or through its web server (Web API). With OPC UA you choose the port (4840) and the security (None, Basic256Sha256 Sign or Sign & Encrypt), log in with a user of the CPU that has the function right *OPC UA server access*, and trust the server certificate on the first connection. When CMsoft Import for TiaPortal exported the PLC, the panel takes the address, the port and the strongest security from that export. The settings are asked for only once per PLC: while a preview of a PLC is online, every other preview of the same PLC goes online by itself.
+
+The navigator sidebar of the web preview contains a collapsible **PLC Online** panel that connects the preview directly to a SIMATIC S7 CPU (S7-1500 / S7-1200 G2) through its built-in web server (JSON-RPC API — see `.github/SimaticWebApi.md`):
 
 1. Expand **PLC Online**, enter the CPU **address**, a **user** and **password** (a user with read access configured in TIA User Management; the page keeps the password in memory only — the login fields are a regular form, so your browser's password manager may offer to save it).
 2. Pick the **read interval** (ms) and the **update mode** — *Every interval* rewrites all values each cycle, *Only on change* updates the table only when a value actually changes.

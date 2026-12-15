@@ -24,9 +24,12 @@ files you explicitly request, and writes diagnostic messages to the *CMsoft View
 output channel. This processing happens **entirely on your computer**. The
 Licensor has no access to it.
 
-When you press **Go online** in a preview, the extension connects over HTTP(S)
-directly from your machine to the web server of the SIMATIC S7 CPU at the
-address you provide, using the credentials you enter. PLC credentials are stored
+When you press **Go online** in a preview, the extension connects directly
+from your machine to the SIMATIC S7 CPU at the address you provide - to its
+OPC UA server or over HTTP(S) to its web server - using the credentials you
+enter. For a signed or encrypted OPC UA connection the extension creates its own
+client certificate once and keeps it on your computer (protected for your
+Windows user account); it is shown only to the PLCs you connect to. PLC credentials are stored
 in Visual Studio Code SecretStorage (and, in browser-based web previews, kept in
 memory only) and are never sent anywhere except to that PLC. No online values,
 tag names or project data are transmitted to the Licensor.
