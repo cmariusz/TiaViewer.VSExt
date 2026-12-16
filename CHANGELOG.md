@@ -1,5 +1,19 @@
 # Change Log
 
+## [2.12.0]
+
+### Added
+
+- **Script editor in the WinCC Unified screen editor** — the **Events** and **Animations** tabs show the script of the event or script dynamization you click below the list: its function with the parameters, the trigger of a script dynamization, and the code and the **Global definition** in two tabs - readable, and edited in place (written to the file as you type). **Open in script editor** shows the script in a text editor of VS Code with JavaScript highlighting. For the JSON screens of TIA Portal V17 - V21, whose scripts are one unreadable string of the screen file, that is a document of its own laid out like a script module of TIA Portal V21.1 (the global definition, the comment of TIA Portal, the function); **Save** there writes the code and the global definition back into the screen file. For TIA Portal V21.1 it is the function in the script module beside the screen, as before. A changed global definition goes to every event script (or every script dynamization) of the screen - TIA Portal keeps one for each. Property events of JSON screens are listed too. Viewing is free, editing needs PRO.
+
+### Changed
+
+- **WinCC Unified screen editor: a new event or script dynamization of a JSON screen** (TIA Portal V17 - V21) opens its script in the script editor instead of the line of the screen file.
+
+### Fixed
+
+- **LAD / FBD / GRAPH editor: a changed network title or comment** of a block of TIA Portal V20 - V21 (its text in the `.s7res` file beside the block) showed "VS Code refused the change of the block source." and the editor kept the old text - although the change was written. The editor now shows the new text at once.
+
 ## [2.11.0]
 
 ### Added
