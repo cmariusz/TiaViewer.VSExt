@@ -1,5 +1,11 @@
 # Change Log
 
+## [2.13.0]
+
+### Fixed
+
+- **GRAPH: branches drawn across each other** — when a branch began while a longer branch of the sequence was still running (for example a fault jump of a step below the start of a stop or remote chain), the line of the new branch crossed the longer one. A branch is now drawn nearer to the path it leaves than every longer branch it would cross, the longer branch further out, so no branch line crosses another one; the branches of one step keep their order (left to right, as in TIA Portal). Short branches one above the other now share the column next to the path they leave, so long sequences take much less width. This applies to the graphical preview, the web preview, the LAD / FBD / GRAPH editor and the WinCC SVGHMI widgets.
+
 ## [2.12.0]
 
 ### Added
