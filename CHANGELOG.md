@@ -1,5 +1,22 @@
 # Change Log
 
+## [2.14.0]
+
+### Added
+
+- **GRAPH: go to the destination step of a jump** — a click on a jump of a sequence (the arrow with the step it jumps to, for example "S1 S_Init") shows that step, like **Go to > Jump destination** in TIA Portal: the page scrolls to the step when it is out of view and rings it for a moment. In the LAD / FBD / GRAPH editor the click also selects the step, so its actions and conditions show beside the sequence. This works in the graphical preview, in the web preview and in the editor.
+- **GRAPH: jump destinations as in TIA Portal** — above a step that jumps lead to, an arrow for each jump names the transition it comes from (for example "← T9"); when several transitions jump to the same step, their arrows stand one above the other. A click on an arrow goes back to that transition and its jump (in the editor it selects the transition). The graphical preview, the web preview, the LAD / FBD / GRAPH editor and newly generated WinCC SVGHMI widgets show the arrows; the charts get a little taller above such steps.
+
+### Fixed
+
+- **Generate Web Preview of a whole project** — the right-click menu of a project folder exported by CMsoft Import for TiaPortal, and of its `Devices`, `PLCs` and `HMIs` folders, had no **Generate Web Preview**, so the web preview of a whole project (every PLC and every HMI in one navigator) could not be started from the Explorer. The command is there now; the folders inside a PLC and the folders of other add-ons still do not show it.
+- **Commands of the Command Palette with an editor of this extension in front** — while the LAD / FBD / GRAPH editor, the WinCC Unified screen editor or the SVGHMI preview was the active tab, **Graphical preview LAD/FBD**, **Generate HTML preview file**, **Generate Web Preview**, **Open source file**, **Review last changes**, **Generate WinCC SVGHMI (GRAPH)**, **Open SVGHMI Preview** and **Open WinCC Unified Screen Editor** run from the Command Palette did not see its file and asked you to select or open one first. They now work on the file of the active editor.
+- **PLC Online: a PLC that does not answer** — over the web API, a CPU that did not answer in time was reported with a message of Windows in the language of Windows (for example "Zadanie zostało anulowane.", "The task was canceled."), and a refused or unreachable connection with a technical text. The PLC Online panel and the PLC tools now say what happened and what to check, for example "No answer from 192.168.0.1 within 20 s (web server and Web API on, address, firewall?)". A connection over OPC UA that cannot be made is reported the same way.
+- **Generate HTML preview file of a CFC chart** — a connection to another chart linked to the page of that chart, which a single HTML file does not have. Its tooltip now names the other chart and says that the web preview of the PLC links the charts.
+- **CFC charts: the sheet button of the sheet in view** stayed on the old sheet after zooming in or out, until the chart was scrolled.
+- **Web preview: the welcome page of a PLC or a project with CFC charts** did not mention them; it now names the CFC charts (and, for a PLC, their `Charts` folder).
+- **Web preview of an HMI without a connection to a PLC** — its header said "PLC online" although its screens run on the internal tags of the HMI only. It now says "No PLC connection", and its tooltip explains why.
+
 ## [2.13.0]
 
 ### Fixed
